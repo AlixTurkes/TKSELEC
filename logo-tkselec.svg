@@ -1,0 +1,23 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cercle orange -->
+  <circle cx="100" cy="100" r="80" fill="#ff8c00"/>
+  
+  <!-- Ampoule -->
+  <g transform="translate(60, 70)">
+    <!-- Corps de l'ampoule -->
+    <path d="M25 5 L45 5 L45 25 Q45 35 35 35 L15 35 Q5 35 5 25 L5 5 Z" fill="none" stroke="black" stroke-width="2"/>
+    
+    <!-- Base de l'ampoule -->
+    <rect x="22" y="35" width="6" height="8" fill="none" stroke="black" stroke-width="2"/>
+    <rect x="20" y="43" width="10" height="4" fill="none" stroke="black" stroke-width="2"/>
+    
+    <!-- Éclair à l'intérieur -->
+    <path d="M35 15 L30 25 L37 25 L32 35" fill="none" stroke="black" stroke-width="2.5"/>
+    
+    <!-- Lignes de lumière qui rayonnent -->
+    <path d="M25 2 L25 -5 M35 2 L35 -5 M45 5 L50 5 M45 15 L50 15 M45 25 L50 25 M35 43 L35 50 M25 43 L25 50 M15 25 L10 25 M15 15 L10 15 M15 5 L10 5" stroke="black" stroke-width="1.5" stroke-dasharray="2,2"/>
+  </g>
+  
+  <!-- Texte TKS ELEC -->
+  <text x="100" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="black">TKS ELEC</text>
+</svg>

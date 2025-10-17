@@ -74,6 +74,27 @@ body {
     font-size: 1.8rem;
 }
 
+.header-lightning {
+    color: #2563eb;
+    font-size: 1.8rem;
+    margin-right: 0.8rem;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.logo-container {
+    margin-right: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.logo-svg {
+    transition: transform 0.3s ease;
+}
+
+.logo-svg:hover {
+    transform: scale(1.1);
+}
+
 .nav-menu {
     display: flex;
     list-style: none;
@@ -250,31 +271,29 @@ body {
     border: 2px solid rgba(255, 255, 255, 0.2);
 }
 
-.electrician-illustration i {
-    font-size: 4rem;
-    color: var(--secondary-color);
+.hero-logo-image {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
     animation: float 3s ease-in-out infinite;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
 }
 
-.electrician-illustration i:nth-child(2) {
-    position: absolute;
-    top: 20%;
-    right: 20%;
-    font-size: 2rem;
-    animation-delay: -1s;
-}
-
-.electrician-illustration i:nth-child(3) {
-    position: absolute;
-    bottom: 20%;
-    left: 20%;
-    font-size: 2.5rem;
-    animation-delay: -2s;
-}
 
 @keyframes float {
     0%, 100% { transform: translateY(0px); }
     50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse {
+    0%, 100% { 
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% { 
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
 }
 
 /* Section Services */
@@ -707,6 +726,10 @@ body {
     font-size: 1.8rem;
 }
 
+.footer-logo .logo-container {
+    margin-right: 0.5rem;
+}
+
 .footer-section p {
     color: #d1d5db;
     margin-bottom: 1rem;
@@ -887,6 +910,12 @@ body {
         height: 250px;
     }
 
+    .hero-logo-image {
+        width: 160px;
+        height: 160px;
+    }
+
+
     .section-header h2 {
         font-size: 2.2rem;
     }
@@ -1046,6 +1075,11 @@ body {
         font-size: 1.5rem;
     }
 
+    .nav-logo .logo-svg {
+        width: 35px;
+        height: 35px;
+    }
+
     .hero {
         padding: 90px 0 50px;
     }
@@ -1089,17 +1123,11 @@ body {
         height: 200px;
     }
 
-    .electrician-illustration i {
-        font-size: 3rem;
+    .hero-logo-image {
+        width: 140px;
+        height: 140px;
     }
 
-    .electrician-illustration i:nth-child(2) {
-        font-size: 1.5rem;
-    }
-
-    .electrician-illustration i:nth-child(3) {
-        font-size: 2rem;
-    }
 
     .section-header h2 {
         font-size: 1.8rem;
@@ -1367,6 +1395,11 @@ body {
 
     .footer-logo i {
         font-size: 1.5rem;
+    }
+
+    .footer-logo .logo-svg {
+        width: 30px;
+        height: 30px;
     }
 
     .footer-section p {

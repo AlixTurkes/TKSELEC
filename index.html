@@ -19,7 +19,7 @@
         <nav class="navbar">
             <div class="nav-container">
                 <div class="nav-logo">
-                    <i class="fas fa-bolt"></i>
+                    <i class="fas fa-bolt header-lightning"></i>
                     <span>TKS ELEC</span>
                 </div>
                 <ul class="nav-menu">
@@ -36,11 +36,6 @@
                         <a href="#contact" class="nav-link">Contact</a>
                     </li>
                 </ul>
-                <div class="nav-toggle">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </div>
             </div>
         </nav>
     </header>
@@ -73,9 +68,7 @@
             </div>
             <div class="hero-image">
                 <div class="electrician-illustration">
-                    <i class="fas fa-tools"></i>
-                    <i class="fas fa-bolt"></i>
-                    <i class="fas fa-lightbulb"></i>
+                    <img src="logo-tkselec.svg" alt="Logo TKS ELEC" class="hero-logo-image">
                 </div>
             </div>
         </div>
@@ -352,7 +345,23 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <div class="footer-logo">
-                        <i class="fas fa-bolt"></i>
+                        <div class="logo-container">
+                            <svg class="logo-svg" viewBox="0 0 100 100" width="35" height="35">
+                                <circle cx="50" cy="50" r="45" fill="#ff8c00"/>
+                                <g transform="translate(25, 25)">
+                                    <!-- Ampoule -->
+                                    <path d="M15 5 L25 5 L25 15 Q25 20 20 20 L10 20 Q5 20 5 15 L5 5 Z" fill="none" stroke="#000" stroke-width="1.5"/>
+                                    <!-- Base de l'ampoule -->
+                                    <rect x="12" y="20" width="6" height="3" fill="none" stroke="#000" stroke-width="1"/>
+                                    <!-- Éclairs de lumière -->
+                                    <path d="M15 2 L15 0 M20 2 L20 0 M10 2 L10 0" stroke="#000" stroke-width="1"/>
+                                    <!-- Éclair à l'intérieur -->
+                                    <path d="M18 8 L16 12 L19 12 L17 16" fill="none" stroke="#000" stroke-width="1.5"/>
+                                </g>
+                                <!-- Texte TKS ELEC -->
+                                <text x="50" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#000">TKS ELEC</text>
+                            </svg>
+                        </div>
                         <span>TKS ELEC</span>
                     </div>
                     <p>Votre électricien de confiance pour tous vos projets.</p>
